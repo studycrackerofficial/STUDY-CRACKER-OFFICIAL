@@ -1,0 +1,6 @@
+{
+  "name": "Study Cracker",
+  "description": "AI-powered undergraduate education platform offering syllabus notes, PYQ practice, AI Sakha doubt solver, interactive virtual labs, and holistic mentorship.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
